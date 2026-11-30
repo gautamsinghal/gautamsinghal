@@ -1,10 +1,10 @@
 # 👋 Hello, Data Science Enthusiasts!
 
-I'm a seasoned Data Scientist with over 8 years of experience in AI/ML and a passion for pushing the boundaries of what's possible with data. Welcome to my GitHub playground where innovation meets implementation!
+I'm a seasoned Data Scientist with over 20 years of experience in AI/ML and a passion for pushing the boundaries of what's possible with data. Welcome to my GitHub playground where innovation meets implementation!
 
 ## 🚀 What I Bring to the Table
 
-- **8+ Years in Data Science**: A journey through the evolution of AI/ML, from traditional algorithms to cutting-edge neural networks.
+- **20+ Years in Data Science**: A journey through the evolution of AI/ML, from traditional algorithms to cutting-edge neural networks.
 - **AI/ML Expertise**: Deep knowledge in machine learning, deep learning, natural language processing, and computer vision.
 - **Generative AI Pioneer**: Extensive project experience in the exciting world of Generative AI, creating new possibilities in content creation, design, and problem-solving.
 
@@ -30,7 +30,7 @@ I'm always open to collaborating on interesting projects or discussing the lates
 
 - 📧 [Email](rajeshthakur1r@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/rajesh-thakur-b87b26151/)
-- 💼 [YouTube](https://www.youtube.com/@PyBron)
+
 
 ---
 
