@@ -28,10 +28,10 @@ The field of AI is ever-evolving, and so am I. I'm constantly updating my skills
 
 I'm always open to collaborating on interesting projects or discussing the latest in AI/ML. Feel free to reach out!
 
-- 📧 [Email](rajeshthakur1r@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/rajesh-thakur-b87b26151/)
+- 📧 [Email](gautamsinghal@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/gautamsinghal/)
 
 
 ---
 
-*"The goal is to turn data into information, and information into insight." – Rajesh Thakur*
+*"The goal is to convert ideas into practical and scalable product." – Gautam Singhal*
